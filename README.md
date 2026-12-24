@@ -1,6 +1,6 @@
-# Hi there, I'm Ataa Mars 👋
+# Hi there, I'm **Ataa Mars** 👋
 
-Welcome to my GitHub profile! I'm a passionate **FullStack ** and **AI engineer**, currently a **Networks & Telecommunications Engineering student at INSAT**. I love building digital experiences and using data to solve real-world problems.
+Welcome to my GitHub profile! I'm a passionate **FullStack** and **AI engineer**, currently a **Networks & Telecommunications Engineering student at INSAT**. I love building digital experiences and using data to solve real-world problems.
 
 ---
 
@@ -27,7 +27,24 @@ Welcome to my GitHub profile! I'm a passionate **FullStack ** and **AI engineer*
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge)
+![Ultralytics](https://img.shields.io/badge/Ultralytics-111F68?style=for-the-badge)
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -35,10 +52,15 @@ Welcome to my GitHub profile! I'm a passionate **FullStack ** and **AI engineer*
 ![Seaborn](https://img.shields.io/badge/Seaborn-1A5480?style=for-the-badge&logo=seaborn&logoColor=white)
 
 
-
 ---
 
 ## 📚 Featured Projects
+
+###  [Football analytics: a computer vision approach to analyze football games](https://github.com/Ataa17/footall-analytics)
+> **footall-analytics** turns a broadcast football clip into an annotated video and match stats,
+> It finds and tracks every player and the ball, splits players into teams by shirt colour, maps the pitch with PnLCalib plus camera tracking, and counts possession, passes and interceptions.
+> It comes with a Streamlit web app and a Docker setup, and it hides anything it can't verify instead of drawing it wrong.
+
 
 ###  [Tunisian Derja Sentiment Classifier](https://github.com/Ataa17/text-classifier)
 > A **binary sentiment analysis system for Tunisian Derja** that leverages TF-IDF and fine-tuned BERT models to classify social media comments as positive or negative across Arabic, Arabizi, and French code-switching.
